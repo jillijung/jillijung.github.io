@@ -1,7 +1,10 @@
 ---
-title: "Jilli Jung"
-subtitle: "[Personal website](https://jillijung.github.io) | [Google Scholar](https://scholar.google.com/citations?user=7SVYZhEAAAAJ&hl=en) | Email: jilli@stanford.edu"
-date: August 5, 2025
+title: Jilli Jung
+subtitle: |
+    \
+    Postdoctoral Researcher at Stanford University \
+    [Personal website](https://jillijung.github.io) | [Google Scholar](https://scholar.google.com/citations?user=7SVYZhEAAAAJ&hl=en) | Email: jilli@stanford.edu
+date: August 29, 2025
 date-format: long
 format:
   pdf:
@@ -9,6 +12,8 @@ format:
     papersize: letter
     fontfamily: libertinus
     fontsize: 11pt
+    header-includes: |
+      \usepackage{graphicx}
 ---
 
 ## EDUCATION
@@ -33,7 +38,7 @@ format:
 ## RESEARCH INTERESTS & TECHNICAL SKILLS
 
 - **Research Interests**:
-    Education policy, Human development, Non-academic outcomes, Demography, Civic education, Causal Inference, Equity, Teacher workforce
+    Education policy, Human development, Non-academic outcomes, Demography, Health, Civic education, Causal Inference, Equity, Teacher workforce
 
 - **Technical Skills**:
     R, STATA
@@ -66,18 +71,21 @@ format:
 
 * **Jung, J.** & Gopalan, M. (Under review). Decomposing the Drivers of Teacher Demographic Shifts by Race/Ethnicity over Five Decades. 
 
-* Kara, M, **Jung, J.**, * Rosinger, K. (Under review). A National Study Examining the Impact of Student Loan Letter Legislation on College Enrollment, Borrowing, and Retention
+* Kara, M, **Jung, J.**, Rosinger, K. (Under review). A National Study Examining the Impact of Student Loan Letter Legislation on College Enrollment, Borrowing, and Retention
 
 
 ## WORKING PAPERS AND PAPERS IN PREPARATION
 * **Jung, J.** Who Runs for School Boards? The Racial and Gender Composition of Boards, 1996–2022
 
-* **Jung, J.**, Robinson, C., Loeb, S. The Effect of Working as a Tutor on Interest in Teaching: Evidence from Regression Discontinuity Design
+* **Jung, J.**, Robinson, C., Loeb, S. The Effect of Working as a Tutor on Interest in Teaching: Evidence from a Regression Discontinuity Design
 
 * **Jung, J.**, Robinson, C., Loeb, S. Tutors Like Me: The Impact of Demographic Matching Between Tutors and Students on Student Outcomes
 
 * **Jung, J.**, Robinson, C., Cortes, K., Loeb, S. The RCT Evaluation of a Three-year High-Impact Tutoring Program for Young Readers
 
+* **Jung, J.**, Ribeiro A., Robinson, C., Loeb, S. Exploring Teacher Engagement with AI tools in K-12 Education: Evidence from Large-scale Usage Data 
+
+* Robinson, C., **Jung, J.**, Zhou, H., Barnes, S., Loeb, S. Tips4Tutors: Helping Tutors Connect and Engage Students
 
 
 ### PEER-REVIEWED JOURNAL ARTICLES IN KOREAN

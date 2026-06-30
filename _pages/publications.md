@@ -53,4 +53,4 @@ You can access my [Google Scholar Profile here](https://scholar.google.com/citat
 
 * **Jung, J.** & Gopalan, M. (Under review). Decomposing the Drivers of Teacher Demographic Shifts by Race/Ethnicity over Five Decades. 
 
-* Kara, M, **Jung, J.**, * Rosinger, K. (Under review). A National Study Examining the Impact of Student Loan Letter Legislation on College Enrollment, Borrowing, and Retention
+* Kara, M, **Jung, J.**, Rosinger, K. (Under review). A National Study Examining the Impact of Student Loan Letter Legislation on College Enrollment, Borrowing, and Retention

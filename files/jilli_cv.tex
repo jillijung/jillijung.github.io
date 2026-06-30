@@ -1,0 +1,596 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+  letterpaper,
+  DIV=11,
+  numbers=noendperiod]{scrartcl}
+
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage[]{libertinus}
+\ifPDFTeX\else  
+    % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+\KOMAoption{captions}{tableheading}
+\usepackage{graphicx}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+
+\usepackage{bookmark}
+
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  pdftitle={Jilli Jung},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Jilli Jung}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{\hfill\break
+Postdoctoral Researcher at Stanford University\\
+\href{https://jillijung.github.io}{Personal website} \textbar{}
+\href{https://scholar.google.com/citations?user=7SVYZhEAAAAJ&hl=en}{Google
+Scholar} \textbar{} Email: jilli@stanford.edu}
+\author{}
+\date{August 29, 2025}
+
+\begin{document}
+\maketitle
+
+
+\subsection{EDUCATION}\label{education}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Ph.D.~in Education Policy}, Pennsylvania State University
+  (2021-2024)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Dual-title in \textbf{Comparative and International Education}
+  \item
+    Minor in \textbf{Demography}
+  \end{itemize}
+\item
+  \textbf{M.A.~in Ethics Education}, Seoul National University
+  (2017-2019)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{Exchange Student}, University of Oklahoma (Fall 2018)
+  \end{itemize}
+\item
+  \textbf{B.A. in Ethics Education}, Minor: Sociology, Seoul National
+  University (2013-2017)
+\end{itemize}
+
+\subsection{ACADEMIC EMPLOYMENT}\label{academic-employment}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Post-doctoral Researcher}, Stanford University (2024-)
+\item
+  \textbf{Managing Editor}, American Journal of Education, Pennsylvania
+  (2022-2024)
+\item
+  \textbf{Researcher}, Korea Institute for Curriculum and Evaluation
+  (2020)
+\end{itemize}
+
+\subsection{RESEARCH INTERESTS \& TECHNICAL
+SKILLS}\label{research-interests-technical-skills}
+
+\begin{itemize}
+\item
+  \textbf{Research Interests}: Education policy, Human development,
+  Non-academic outcomes, Demography, Health, Civic education, Causal
+  Inference, Equity, Teacher workforce
+\item
+  \textbf{Technical Skills}: R, STATA
+\end{itemize}
+
+\subsection{PEER-REVIEWED JOURNAL
+ARTICLES}\label{peer-reviewed-journal-articles}
+
+\begin{itemize}
+\item
+  Byun, S., Park, S., Chung, H., \textbf{Jung, J.}, Shin, T., \& Kim, J.
+  (Accepted). Does Shadow Education Affect Behavioral (Dis)Engagement?
+  Evidence from South Korean Elementary School Students.
+  \emph{Comparative Education Review}
+\item
+  Gopalan, M., \textbf{Jung, J.}, Hanselman, P. (2025). Historical
+  Patterns and Trends in Teacher-Student Demographic Changes in the US.
+  \emph{Socius}, 11. https://doi.org/10.1177/23780231251321323
+\item
+  Gopalan, M., \textbf{Jung, J.}, Chiang, S., Linden-Carmichae, A., \&
+  Lanza, S. (2024). College Students' Sense of Belonging and Alcohol Use
+  amidst COVID-19: Evidence from a 21-day Daily Diary Study. \emph{PloS
+  ONE}, 19(12). https://doi.org/10.1371/journal.pone.0310496.
+\item
+  \textbf{Jung, J.}, \& Fenelon, A. (2024). Do Later School Start Times
+  Improve Adolescents' Sleep and Substance Use? A Quasi-experimental
+  Study. \emph{Preventive Medicine}, 185.
+  https://doi.org/10.1016/j.ypmed.2024.108028.
+\item
+  \textbf{Jung, J.}, \& Gopalan, M. (2024). The Stubborn
+  Unresponsiveness of Youth Voter Turnout to Civic Education:
+  Quasi-experimental Evidence from State-Mandated Civics Tests.
+  \emph{Educational Evaluation and Policy Analysis}, 46(4), 764-787.
+  https://doi.org/10.3102/01623737231195887
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Policy Brief:
+    \href{https://scholars.org/contribution/state-mandated-civics-test-policy-does-not}{Scholars
+    Strategy Network}
+  \item
+    Media Coverage:
+    \href{https://www.aera.net/Newsroom/Study-Finds-That-State-Mandated-Civics-Test-Policy-Does-Not-Improve-Youth-Voter-Turnout}{AERA
+    Newsroom},
+    \href{https://www.diverseeducation.com/reports-data/article/15546897/study-cei-civics-test-policy-ineffective-at-improving-youth-voter-turnout}{Diverse},
+    Education Week
+    \href{https://www.edweek.org/teaching-learning/this-popular-high-school-civics-requirement-doesnt-boost-voting-habits/2023/09}{1}
+    \href{https://www.edweek.org/teaching-learning/elections-depend-on-young-voters-can-civics-tests-drive-up-their-turnout/2022/11}{2},
+    \href{https://www.enidnews.com/news/study-civics-tests-dont-improve-voter-turnout/article_ea1834f6-566d-11ee-ac7b-d37def1c8f6b.html}{Enid
+    News},
+    \href{https://www.eurekalert.org/news-releases/1001334}{EurekAlert!},
+    \href{https://www.kosu.org/education/2023-09-19/civics-test-mandates-like-oklahomas-havent-improved-young-voter-turnout-study-finds}{KOSU
+    -- NPR},
+    \href{https://www.newswise.com/articles/study-finds-that-state-mandated-civics-test-policy-does-not-improve-youth-voter-turnout?sc=rsla}{News
+    Wise},
+    \href{https://www.psu.edu/news/education/story/civics-test-policy-fails-increase-youth-voter-turnout-researchers-find/?utm_audience=Combined&utm_source=newswire&utm_medium=email&utm_campaign=Education\%20Headlines&utm_content=10-25-2023-09-52&utm_term=Stories\%20-\%201}{Pennsylvania
+    State University News},
+    \href{https://phys.org/news/2023-09-state-mandated-civics-policy-youth-voter.html}{Phys
+    Org},
+    \href{https://scienmag.com/civics-test-policy-fails-to-increase-youth-voter-turnout-researchers-find/}{Science
+    Magazine}, and
+    \href{https://www.wlrn.org/elections-coverage/2023-09-18/florida-civics-engagement-voter-turnout-elections}{WLRN}.
+  \end{itemize}
+\item
+  Byun, S. Y., \textbf{Jung, J.}, \& Shin, T. S. (2023). Does shadow
+  education discourage or encourage creative thinking? Evidence from
+  South Korea. Journal for the Study of Education and Development.
+  \emph{Journal for the Study of Education and Development}, 46(4),
+  774-808. https://doi.org/10.1080/02103702.2023.2230042
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Best Paper Award 2023 in the thematic area of Applied Educational
+    Research in the Journal for the Study of Education and Development
+  \end{itemize}
+\item
+  Yi, H. J., Shin, Y. J., Min, Y., Jeong, J., \textbf{Jung, J.}, \&
+  Kang, Y. (2023). Perception and Experience of Sexual and Gender
+  Minority Korean Youth in School Counseling. \emph{International
+  Journal for the Advancement of Counselling}, 45(2), 189-209.
+  https://doi.org/10.1007/s10447-022-09490-0
+\end{itemize}
+
+\subsection{MANUSCRIPTS UNDER REVIEW}\label{manuscripts-under-review}
+
+\begin{itemize}
+\item
+  \textbf{Jung, J.} (R\&R). Uncovering Absence Patterns among LGBTQ+
+  Students: Evidence from 190,000 Students in 2013--2020.
+\item
+  \textbf{Jung, J.} \& Fenelon, A. (Under review). Effects of Later
+  School Start Time Policies on Sleep and Time Use Differ Across School
+  Levels.
+\item
+  \textbf{Jung, J.} \& Gopalan, M. (Under review). Decomposing the
+  Drivers of Teacher Demographic Shifts by Race/Ethnicity over Five
+  Decades.
+\item
+  Kara, M, \textbf{Jung, J.}, Rosinger, K. (Under review). A National
+  Study Examining the Impact of Student Loan Letter Legislation on
+  College Enrollment, Borrowing, and Retention
+\end{itemize}
+
+\subsection{WORKING PAPERS AND PAPERS IN
+PREPARATION}\label{working-papers-and-papers-in-preparation}
+
+\begin{itemize}
+\item
+  \textbf{Jung, J.} Who Runs for School Boards? The Racial and Gender
+  Composition of Boards, 1996--2022
+\item
+  \textbf{Jung, J.}, Robinson, C., Loeb, S. The Effect of Working as a
+  Tutor on Interest in Teaching: Evidence from a Regression
+  Discontinuity Design
+\item
+  \textbf{Jung, J.}, Robinson, C., Loeb, S. Tutors Like Me: The Impact
+  of Demographic Matching Between Tutors and Students on Student
+  Outcomes
+\item
+  \textbf{Jung, J.}, Robinson, C., Cortes, K., Loeb, S. The RCT
+  Evaluation of a Three-year High-Impact Tutoring Program for Young
+  Readers
+\item
+  \textbf{Jung, J.}, Ribeiro A., Robinson, C., Loeb, S. Exploring
+  Teacher Engagement with AI tools in K-12 Education: Evidence from
+  Large-scale Usage Data
+\item
+  Robinson, C., \textbf{Jung, J.}, Zhou, H., Barnes, S., Loeb, S.
+  Tips4Tutors: Helping Tutors Connect and Engage Students
+\end{itemize}
+
+\subsubsection{PEER-REVIEWED JOURNAL ARTICLES IN
+KOREAN}\label{peer-reviewed-journal-articles-in-korean}
+
+\begin{itemize}
+\item
+  Byun, S., Park, S., \& \textbf{Jung, J.} (2024). Socioeconomic
+  Disparities in Korean Children's Expected Occupational Status: An
+  International Comparative Perspective. \emph{Korean Journal of
+  Sociology of Education}, 34(2), 55-87.
+  http://dx.doi.org/10.32465/ksocio.2024.34.2.003
+\item
+  Chung, H., Park, S., \textbf{Jung, J.}, \& Byun, S., (2024). The
+  effect of graduating from a private elementary school on college
+  admissions results. \emph{Korean Journal of Sociology of Education},
+  34(1), 197-236. http://dx.doi.org/10.32465/ksocio.2024.34.1.007
+\item
+  Byun, S., Chung, H., \& \textbf{Jung, J.} (2022). The effect of
+  private elementary school attendance on the likelihood of attending
+  elite high schools. \emph{Korean Journal of Sociology of Education},
+  32(1), 59-89. http://dx.doi.org/10.32465/ksocio.2022.32.1.003
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Media Coverage:
+    \href{https://m.kmib.co.kr/view.asp?arcid=0018047828&code=61121111&sid1=soc}{Kukminilbo}
+  \end{itemize}
+\item
+  Kim, H., Yu, K., \textbf{Jung, J.} (2020). A longitudinal analysis of
+  the characteristics of democratic citizens in South Korean moral
+  education textbooks, 1973-2020. \emph{Journal of Moral \& Ethics
+  Education}, 69, 375-410.
+  http://dx.doi.org/10.18338/kojmee.2020..69.375
+\item
+  \textbf{Jung, J.}, \& Hwang, S. (2020). The influence of family income
+  on adolescents' Grit: The mediation roles of extracurricular
+  activities and parenting style. \emph{Korean Journal of Youth
+  Studies}, 27(11), 283-312.
+  http://dx.doi.org/10.21509/KJYS.2020.11.27.11.283
+\item
+  \textbf{Jung, J.}, \& Yu, K. (2020). The roles of national identity
+  and intergroup contact on South Koreans' attitudes toward North Korean
+  defectors: A multicultural perspective. \emph{Multicultural Education
+  Studies}, 13(3), 85-111. http://dx.doi.org/10.14328/MES.2020.9.30.85
+\item
+  Kim, H., Yu, K., \textbf{Jung, J.}, Sin, J., \& Kim, D. (2020). A
+  longitudinal analysis of the contents of national and global
+  citizenship in South Korean moral education textbooks, 1973-2020.
+  \emph{Journal of Moral \& Ethics Education}, 68, 223-254.
+  http://dx.doi.org/10.18338/kojmee.2020..68.223
+\item
+  \textbf{Jung, J.} (2019). Gender representation in middle school moral
+  education textbooks in South Korea, 1973-2019. \emph{Journal of Moral
+  \& Ethics Education}, 64, 241-270.
+  http://dx.doi.org/10.18338/kojmee.2019..64.241 (in Korean)
+\end{itemize}
+
+\subsection{SELECTED CONFERENCE
+PRESENTATIONS}\label{selected-conference-presentations}
+
+† Indicates first author presentation
+
+\begin{itemize}
+\item
+  \textbf{2025}: Association for Public Policy Analysis and Management†;
+  Society for Research on Educational Effectiveness†
+\item
+  \textbf{2024}: Association for Education Finance and Policy†;
+  Association for Public Policy Analysis and Management†; American
+  Educational Research Association†; Comparative and International
+  Education Society; Population Association of America†
+\item
+  \textbf{2023}: Association for Education Finance and Policy†;
+  Association for Public Policy Analysis and Management†; European
+  Association for Research on Learning and Instruction; IEA
+  International Research Conference; Midwest Political Science
+  Association†; Society for Research on Educational Effectiveness†;
+  Southern Economic Association†
+\item
+  \textbf{2022}: American Educational Research Association†; Comparative
+  and International Education Society; Korean Education Longitudinal
+  Study Conference; Pennsylvania State University College of Education
+  Research Conference†
+\item
+  \textbf{2021}: International Conference on Education Research†; Korean
+  Education Longitudinal Study Conference; Pennsylvania State University
+  College of Education Research Conference†; Seoul National University
+  College of Education Research Conference; Society for the
+  Psychological Study of Social Issues†
+\item
+  \textbf{2020}: Comparative and International Education Society†;
+  Korean Association for Multicultural Education International
+  Conference†; Korean Children and Youth Panel Survey†; Korean Society
+  for Moral \& Ethics Education
+\item
+  \textbf{2019}: Comparative and International Education Society†;
+  Korean Society for Moral \& Ethics Education
+\end{itemize}
+
+\subsection{INVITED TALKS}\label{invited-talks}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Jung, J.}, \& Gopalan, M. (2024). The Stubborn
+  Unresponsiveness of Youth Voter Turnout to Civic Education:
+  Quasi-Experimental Evidence from State-Mandated Civics Tests. Paper
+  presented at the winter collaborative meeting of the Council of Chief
+  State School Officers.
+\item
+  \textbf{Jung, J.} (2023). The role of early childhood education
+  coverage policies. Paper presented at the Comparative and
+  International Education Speaker Series. Pennsylvania State University
+\end{itemize}
+
+\subsection{TEACHING EXPERIENCE}\label{teaching-experience}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Teaching Assistant}, Education in American Society
+  (Undergraduate course), Pennsylvania State University (2024 Spring and
+  Summer)
+\item
+  \textbf{Middle School Teacher}, Ethics 1 \& 2, Munwon Middle School
+  (2021)
+\item
+  \textbf{Teaching Assistant}, Social Thought and Ethics (Undergraduate
+  course) and North Korean Studies (Undergraduate course), Seoul
+  National University (2017-2019)
+\end{itemize}
+
+\subsection{SELECTED FELLOWSHIPS, SCHOLARSHIPS, AND
+AWARDS}\label{selected-fellowships-scholarships-and-awards}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{SREE Researchers of Color Mentored Travel Award}, Society for
+  Research on Educational Effectiveness (2024)
+\item
+  \textbf{AEFP Roe L. Johns Student Travel Grant}, Association for
+  Education Finance and Policy (\$400) (2024)
+\item
+  \textbf{APPAM Equity and Inclusion Fellowship}, Association for Public
+  Policy Analysis and Management (2023)
+\item
+  \textbf{SREE Researchers of Color Mentored Travel Award}, Society for
+  Research on Educational Effectiveness (2023)
+\item
+  \textbf{Michael Salwen Scholarship}, Korean-American Educational
+  Researchers Association (\$500) (2023)
+\item
+  \textbf{AERA Graduate Student Travel Award}, AERA International
+  Studies SIG (\$350) (2023)
+\item
+  \textbf{AERA Graduate Student Travel Award}, AERA Division G (\$95)
+  (2023)
+\item
+  \textbf{AEFP Roe L. Johns Student Travel Grant}, Association for
+  Education Finance and Policy (\$145) (2023)
+\item
+  \textbf{California Health Interview Survey (CHIS) Data Student
+  Scholarship}, UCLA Center for Health Policy Research (\$500) (2023)
+\item
+  \textbf{NAEP Data Training Workshop Award}, American Institutes for
+  Research (2023)
+\item
+  \textbf{Early Career Diversity Research Award}, Edna Bennett Pierce
+  Prevention Research Center (\$1,500) (2022-2023)
+  \href{https://prevention.psu.edu/news/prevention-research-center-funds-projects-promoting-the-health-of-diverse-groups/}{Link
+  to news article}
+\item
+  \textbf{P.E.O. International Peace Scholarship}, P.E.O. (\$9,000)
+  (2022-2023)
+\item
+  \textbf{CIED Summer Research Grant}, PSU Comparative and International
+  Education Program (\$1,000) (2022)
+\item
+  \textbf{AERA Graduate Student Travel Award}, AERA International
+  Studies SIG (\$160) (2022)
+\item
+  \textbf{Second Place}, Seoul National University College of Education
+  Research Conference Award (2021)
+\item
+  \textbf{Fulbright Graduate Student Program Alternate Candidate},
+  Fulbright Korea (2020)
+\item
+  \textbf{Graduate Student Directed Research Grant}, Seoul National
+  University (2019)
+\item
+  \textbf{Fellowship for Next Generation Scholars}, Seoul National
+  University (2017-2018)
+\item
+  \textbf{ChungGuan Scholarship}, Seoul National University College of
+  Education Alumni Association (2015)
+\item
+  \textbf{SNU Merit-Based Scholarship}, Seoul National University
+  (2014-2016)
+\end{itemize}
+
+\subsection{COMMUNITY SERVICE AND
+LEADERSHIP}\label{community-service-and-leadership}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Vice President}, Education Policy Studies Student Association,
+  Pennsylvania State University (2023-2024)
+\item
+  \textbf{Graduate Student Representative}, AERA International Studies
+  SIG, American Educational Research Association (2023-2024)
+\item
+  \textbf{Student President}, Department of Ethics Education, Seoul
+  National University (2015)
+\item
+  \textbf{Journal Referee}, Educational Researcher (2024, 2024),
+  American Educational Research Association Conference Proposal (2022)
+\end{itemize}
+
+\subsection{PROFESSIONAL MEMBERSHIPS AND
+AFFILIATIONS}\label{professional-memberships-and-affiliations}
+
+\begin{itemize}
+\tightlist
+\item
+  Association for Education Finance \& Policy (AEFP)
+\item
+  American Educational Research Association (AERA)
+\item
+  Association for Public Policy Analysis \& Management (APPAM)
+\item
+  Society for Research on Educational Effectiveness (SREE)
+\end{itemize}
+
+
+
+
+\end{document}

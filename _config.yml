@@ -156,6 +156,8 @@ include:
   - _pages
   - files
 exclude:
+  - "files/*.qmd"
+  - "*.qmd"
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

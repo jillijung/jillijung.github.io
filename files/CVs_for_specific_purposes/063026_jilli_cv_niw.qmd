@@ -1,0 +1,313 @@
+---
+title: Jilli Jung
+subtitle: |
+    [Personal website](https://jillijung.github.io) | [Google Scholar](https://scholar.google.com/citations?user=7SVYZhEAAAAJ&hl=en) | Email: jilli@stanford.edu
+date: June, 2026
+date-format: "MMMM, YYYY"
+format:
+  pdf:
+    colorlinks: true
+    papersize: letter
+    fontfamily: libertinus
+    fontsize: 11pt
+    include-in-header: 
+        text: |
+            \usepackage{scrlayer-scrpage}
+            \usepackage{lastpage}
+
+            \setkomafont{pagehead}{\normalfont}
+            \cohead{Jilli Jung}
+            \lohead{Postdoc at Stanford}
+            \rohead{June, 2026}  
+
+            % remove extra space around sub-bullets in a Quarto list?
+            \usepackage{enumitem}
+            \setlist[itemize]{topsep=0pt,itemsep=0pt,partopsep=0pt,parsep=0pt}
+            \setlist[enumerate]{topsep=0pt,itemsep=0pt,partopsep=0pt,parsep=0pt}   
+            % allows reference to total page number
+            \usepackage{lastpage} 
+            \cfoot{\pagemark\ of \pageref{LastPage}} % Page numbering: n of N
+
+            
+
+    geometry:
+      - inner=2cm
+      - outer=2cm
+      - top=2cm
+      - bottom=2cm
+      #- headsep=22pt
+      #- headheight=11pt
+      #- footskip=33pt
+      #- ignorehead
+      #- ignorefoot
+      #- heightrounded
+---
+\vspace{-20pt}
+## ACADEMIC EMPLOYMENT
+
+- **Post-doctoral Researcher**, SCALE Initiative, Stanford University (2024-)
+- **Managing Editor**, American Journal of Education, Pennsylvania (2022-2024)
+- **Researcher**, Korea Institute for Curriculum and Evaluation (2020)
+
+## EDUCATION
+
+- **Ph.D. in Educational Theory and Policy**, Pennsylvania State University (2021-2024)
+    -   Dual-title in **Comparative and International Education**
+    -   Minor in **Demography**
+
+- **M.A. in Ethics Education**, Seoul National University (2017-2019)
+    - **Exchange Student**, University of Oklahoma (Fall 2018)
+
+- **B.A. in Ethics Education**, Minor: Sociology, Seoul National University (2013-2017)
+
+
+
+## RESEARCH INTERESTS & TECHNICAL SKILLS
+
+- **Research Interests**:
+    Education policy, Human development, Non-academic outcomes, Demography, Health, Civic education, Causal Inference, Equity, Teacher workforce
+
+- **Technical Skills**:
+    R, STATA
+
+
+## PEER-REVIEWED JOURNAL ARTICLES
+
+* **Jung, J.** (accepted). Intersectional Disparities in School Absence: Evidence from over 190,000 LGBTQ+ Students in 2013–2020. *Educational Researcher*.
+
+* Byun, S., Park, S., Chung, H., **Jung, J.**, Shin, T., & Kim, J. (2026). Does Shadow Education Affect Behavioral (Dis)engagement? Evidence from South Korean Elementary School Students. *Comparative Education Review*, 70(1). https://doi.org/10.1086/739181
+    * Media Coverage: [Pennsylvania State University News](https://www.psu.edu/news/education/story/private-tutoring-linked-student-disengagement-researchers-find)
+
+* Gopalan, M., **Jung, J.**, Hanselman, P. (2025). Historical Patterns and Trends in Teacher-Student Demographic Changes in the US. *Socius*, 11. https://doi.org/10.1177/23780231251321323
+
+* Gopalan, M., **Jung, J.**, Chiang, S., Linden-Carmichae, A., & Lanza, S. (2024). College Students’ Sense of Belonging and Alcohol Use amidst COVID-19: Evidence from a 21-day Daily Diary Study. *PloS ONE*, 19(12). https://doi.org/10.1371/journal.pone.0310496.
+
+* **Jung, J.**, & Fenelon, A. (2024). Do Later School Start Times Improve Adolescents' Sleep and Substance Use? A Quasi-experimental Study. *Preventive Medicine*, 185. https://doi.org/10.1016/j.ypmed.2024.108028.
+
+* **Jung, J.**, & Gopalan, M. (2024). The Stubborn Unresponsiveness of Youth Voter Turnout to Civic Education: Quasi-experimental Evidence from State-Mandated Civics Tests. *Educational Evaluation and Policy Analysis*, 46(4), 764-787. https://doi.org/10.3102/01623737231195887
+    * Policy Brief: [Scholars Strategy Network](https://scholars.org/contribution/state-mandated-civics-test-policy-does-not)
+    * Media Coverage: [AERA Newsroom](https://www.aera.net/Newsroom/Study-Finds-That-State-Mandated-Civics-Test-Policy-Does-Not-Improve-Youth-Voter-Turnout), [Diverse](https://www.diverseeducation.com/reports-data/article/15546897/study-cei-civics-test-policy-ineffective-at-improving-youth-voter-turnout), Education Week [1](https://www.edweek.org/teaching-learning/this-popular-high-school-civics-requirement-doesnt-boost-voting-habits/2023/09) [2](https://www.edweek.org/teaching-learning/elections-depend-on-young-voters-can-civics-tests-drive-up-their-turnout/2022/11), [Enid News](https://www.enidnews.com/news/study-civics-tests-dont-improve-voter-turnout/article_ea1834f6-566d-11ee-ac7b-d37def1c8f6b.html), [EurekAlert!](https://www.eurekalert.org/news-releases/1001334), [KOSU – NPR](https://www.kosu.org/education/2023-09-19/civics-test-mandates-like-oklahomas-havent-improved-young-voter-turnout-study-finds), [News Wise](https://www.newswise.com/articles/study-finds-that-state-mandated-civics-test-policy-does-not-improve-youth-voter-turnout?sc=rsla), [Pennsylvania State University News](https://www.psu.edu/news/education/story/civics-test-policy-fails-increase-youth-voter-turnout-researchers-find/?utm_audience=Combined&utm_source=newswire&utm_medium=email&utm_campaign=Education%20Headlines&utm_content=10-25-2023-09-52&utm_term=Stories%20-%201), [Phys Org](https://phys.org/news/2023-09-state-mandated-civics-policy-youth-voter.html), [Scienmag](https://scienmag.com/civics-test-policy-fails-to-increase-youth-voter-turnout-researchers-find/), and [WLRN](https://www.wlrn.org/elections-coverage/2023-09-18/florida-civics-engagement-voter-turnout-elections).
+
+* Byun, S. Y., **Jung, J.**, & Shin, T. S. (2023). Does shadow education discourage or encourage creative thinking? Evidence from South Korea. Journal for the Study of Education and Development. *Journal for the Study of Education and Development*, 46(4), 774-808. https://doi.org/10.1080/02103702.2023.2230042
+    * Best Paper Award 2023 in the thematic area of Applied Educational Research in the Journal for the Study of Education and Development
+
+* Yi, H. J., Shin, Y. J., Min, Y., Jeong, J., **Jung, J.**, & Kang, Y. (2023). Perception and Experience of Sexual and Gender Minority Korean Youth in School Counseling. *International Journal for the Advancement of Counselling*, 45(2), 189-209. https://doi.org/10.1007/s10447-022-09490-0
+
+
+## MANUSCRIPTS UNDER REVIEW 
+
+* **Jung, J.** & Fenelon, A. (Under review). Effects of Later School Start Time Policies on Sleep and Time Use Differ Across School Levels.
+
+* **Jung, J.** & Gopalan, M. (Under review). Decomposing the Drivers of Teacher Demographic Shifts by Race/Ethnicity over Five Decades. 
+
+* Kara, M, **Jung, J.**, Rosinger, K. (Under review). A National Study Examining the Impact of Student Loan Letter Legislation on College Enrollment, Borrowing, and Retention
+
+
+## WORKING PAPERS AND PAPERS IN PREPARATION
+
+* **Jung, J.** Who Runs for School Boards? The Racial and Gender Composition of Boards, 1996–2022
+
+* **Jung, J.** (with Robinson, C., Loeb, S.) The Effect of Working as a Tutor on Interest in Teaching: Evidence from a Regression Discontinuity Design
+    * Policy brief: [Stanford NSSA](https://www.ednc.org/wp-content/uploads/2025/10/Tutor-to-Teacher-Pipeline-Brief.pdf)
+
+* **Jung, J.** (with Robinson, C., Loeb, S.) How Much Do Tutors Matter? Evidence on Tutor Effectiveness from Random Assignment of Tutors to Students
+
+* **Jung, J.**, (with Robinson, C., Ripma, T., Cortes, K., Kortecamp, K., Loeb, S.) Early literacy tutoring and children’s reading trajectories: Evidence from a four-year randomized controlled trial
+
+<!--* **Jung, J.**, Robinson, C., Loeb, S. Tutors Like Me: The Impact of Demographic Matching Between Tutors and Students on Student Outcomes
+
+* **Jung, J.**, Ribeiro A., Robinson, C., Loeb, S. Exploring Teacher Engagement with AI tools in K-12 Education: Evidence from Large-scale Usage Data 
+
+* Robinson, C., **Jung, J.**, Zhou, H., Barnes, S., Loeb, S. Tips4Tutors: Helping Tutors Connect and Engage Students
+-->
+
+## PEER-REVIEWED JOURNAL ARTICLES IN KOREAN
+* Byun, S., Park, S., & **Jung, J.** (2024). Socioeconomic Disparities in Korean Children's Expected Occupational Status: An International Comparative Perspective. *Korean Journal of Sociology of Education*, 34(2), 55-87. http://dx.doi.org/10.32465/ksocio.2024.34.2.003
+
+* Chung, H., Park, S., **Jung, J.**, & Byun, S., (2024). The effect of graduating from a private elementary school on college admissions results. *Korean Journal of Sociology of Education*, 34(1), 197-236. http://dx.doi.org/10.32465/ksocio.2024.34.1.007
+
+* Byun, S., Chung, H., & **Jung, J.** (2022). The effect of private elementary school attendance on the likelihood of attending elite high schools. *Korean Journal of Sociology of Education*, 32(1), 59-89. http://dx.doi.org/10.32465/ksocio.2022.32.1.003
+    * Media Coverage: Kukminilbo <!--[Kukminilbo](https://m.kmib.co.kr/view.asp?arcid=0018047828&code=61121111&sid1=soc)-->
+
+* Kim, H., Yu, K., **Jung, J.** (2020). A longitudinal analysis of the characteristics of democratic citizens in South Korean moral education textbooks, 1973-2020. *Journal of Moral & Ethics Education*, 69, 375-410. http://dx.doi.org/10.18338/kojmee.2020..69.375
+
+* **Jung, J.**, & Hwang, S. (2020). The influence of family income on adolescents’ Grit: The mediation roles of extracurricular activities and parenting style. *Korean Journal of Youth Studies*, 27(11), 283-312. http://dx.doi.org/10.21509/KJYS.2020.11.27.11.283
+
+* **Jung, J.**, & Yu, K. (2020). The roles of national identity and intergroup contact on South Koreans’ attitudes toward North Korean defectors: A multicultural perspective. *Multicultural Education Studies*, 13(3), 85-111. http://dx.doi.org/10.14328/MES.2020.9.30.85
+
+* Kim, H., Yu, K., **Jung, J.**, Sin, J., & Kim, D. (2020). A longitudinal analysis of the contents of national and global citizenship in South Korean moral education textbooks, 1973-2020. *Journal of Moral & Ethics Education*, 68, 223-254. http://dx.doi.org/10.18338/kojmee.2020..68.223
+
+* **Jung, J.** (2019). Gender representation in middle school moral education textbooks in South Korea, 1973-2019. *Journal of Moral & Ethics Education*, 64, 241-270. http://dx.doi.org/10.18338/kojmee.2019..64.241 (in Korean)
+
+
+## SELECTED CONFERENCE PRESENTATIONS  <!-- (long version) -->
+
+* **Jung, J.**, & Robinson, C. D., Loeb, S. (2026). Tutor-to-Teacher Pipeline: The Effect of Working as a Tutor on Interest in Teaching. Paper presented at the annual meeting of the *American Educational Research Association*, Los Angeles.
+
+* **Jung, J.**, & Robinson, C. D., Loeb, S. (2026). Tutor-to-Teacher Pipeline: The Effect of Working as a Tutor on Interest in Teaching. Paper presented at the annual meeting of the *American Education Finance and Policy*, Chicago.
+
+* **Jung, J.** & Gopalan, M. (2025). Decomposing the Drivers of Teacher Demographic Shifts by Race/Ethnicity over Five Decades. Poster presented at the annual meeting of the *Association for Public Policy Analysis and Management*, Seattle. 
+
+* **Jung, J.**, & Robinson, C. D., Loeb, S. (2025). The Effect of Tutor-Student Demographic Matching on Tutoring Effectiveness. Paper presented at the annual meeting of the *Society for Research on Educational Effectiveness*, Chicago.
+
+* **Jung, J.**, & Fenelon, A. (2024). Flipping the Bell? Exploring the effects of a later school start time on sleep across school levels. Paper presented at the annual meeting of the *Population Association of America*, Columbus.
+
+* **Jung, J.**, & Shin, J., (2024) Exploring the Heterogeneous Effects of Civic Education on Voter Turnout Using Causal Forests. Paper presented at the annual meeting of the *American Educational Research Association*, Philadelphia.
+
+* **Jung, J.**, & Fenelon, A. (2024). Does later school start improve adolescents’ sleep and substance use?: A quasi-experimental study. Paper presented at the annual meeting of the *American Educational Research Association*, Philadelphia.
+
+* **Jung, J.**, & Fenelon, A. (2024). Does later school start improve adolescents’ sleep and substance use?: A quasi-experimental study. Paper presented at the annual meeting of the *Association for Education Finance & Policy*, Maryland.
+
+* Park, S., **Jung, J.**, Byun, S. (2024). Changes in the Effect of Parent-Child Communication on Children's Academic Achievement in South Korea: 2000-2018. Paper presented at the annual meeting of the *Comparative and International Education Society*, Miami.
+
+* **Jung, J.**, & Fenelon, A. (2023). Do Policies Delaying School Start Times Improve Adolescents' Sleep, Substance Use, and Irritability?: Evidence from South Korea. Paper presented at the annual meeting of the *Association for Public Policy Analysis and Management*, Baltimore.
+
+* **Jung, J.**, & Gopalan, M. (2023). The Stubborn Unresponsiveness of Youth Voter Turnout to Civic Education: Quasi-Experimental Evidence from State-Mandated Civics Tests. Paper presented at the annual meeting of the *Southern Economic Association*, New Orleans.
+
+* **Jung, J.**, & Fenelon, A. (2023). Does later school start improve adolescents’ sleep and substance use?: A quasi-experimental evidence from South Korea. Paper presented at the annual meeting of the *Society for Research on Educational Effectiveness*, Arlington.
+
+* **Jung, J.**, & Gopalan, M. (2023). The Stubborn Unresponsiveness of Youth Voter Turnout to Civic Education: Quasi-Experimental Evidence from State-Mandated Civics Tests. Paper presented at the annual meeting of the *Midwest Political Science Association*, Chicago.
+
+* Byun, S., **Jung, J.**, & Park, S. (2023). Trends in Socioeconomic Disparities in Adolescents’ Expected Occupational Status: 2000- 2018. Paper presented at the annual meeting of the *American Educational Research Association*, Chicago.
+
+* **Jung, J.**, & Gopalan, M. (2023). The Stubborn Unresponsiveness of Youth Voter Turnout to Civic Education: Quasi-Experimental Evidence from State-Mandated Civics Tests. Paper presented at the annual meeting of the *Association for Education Finance & Policy*, Denver.
+
+* Kim, H., & **Jung, J.** (2023). Immigrant Integration Policy, Educational Expectations, and Native Adolescents’ Political Trust : Evidence from 23 European Countries. Paper presented at the annual meeting of the *Comparative and International Education Society*, Washington DC.
+
+* Byun, S., **Jung, J.**, & Shin, T. (2023). Does Shadow Education Discourage Creative Thinking? Evidence from South Korea. Paper presented at the annual meeting of the *Comparative and International Education Society*, Washington DC.
+
+* Byun, S., **Jung, J.**, & Park, S. (2023). Socioeconomic Disparities in Adolescents’ Expected Occupational Status: A Comparative Study of South Korea and the United States. Paper presented at the annual meeting of the *Comparative and International Education Society*, Washington DC.
+
+* Byun, S., **Jung, J.**, & Shin, T. (2022). Does Shadow Education Discourage Creative Thinking? Evidence from South Korea. Paper presented at the 16th meeting of *Korean Education Longitudinal Study Conference*, Jincheon.
+
+* **Jung, J.**, & Gopalan, M. (2022). Civic Education fails to affect youth voter turnout yet again: Evidence from a Quasi-experimental evaluation of State-Mandated Civics Test Policies in High Schools. Paper presented at the *Pennsylvania State University College of Education Research Conference*, State College.
+
+* **Jung, J.**, & Byun, S. (2022). Explaining socioeconomic disparities in participation in civic activities at school: The role of political socialization at home. Paper presented at the annual meeting of the *American Educational Research Association*, San Diego.
+
+* Byun, S., Chung, H., & **Jung, J.** (2021). The effect of private elementary school attendance on the likelihood of attending elite high schools. Paper presented at the 15th meeting of *Korean Education Longitudinal Study Conference*, Jincheon
+
+* Min, Y., Yi, H., Jung, JW., **Jung, J.**, & Kang, Y. (2021). Perception and experience of sexual and gender minority Korean youth in school counseling. Paper presented at the annual meeting of the *Seoul National University College of Education Research Conference*, Seoul.
+
+* **Jung, J.** (2021). The effect of innovation schools on students' shadow education participation: A propensity score analysis. Paper presented at the annual meeting of the *International Conference on Education Research* (Via Zoom due to COVID-19).
+
+* **Jung, J.** (2021). Unequal access to civic activities at school: Does political home environment matter?. Paper presented at the *Pennsylvania State University College of Education Research Conference*, State College.
+
+* **Jung, J.** (2021). Can civic education compensate for disparities in civic development?: Generalized propensity score analysis of 19 countries. Paper presented at the annual meeting of the *Society for the Psychological Study of Social Issues* (Via Zoom due to COVID-19).
+
+* **Jung, J.**, & Yu, K. (2020). Can inclusive national identity and intergroup contact lessen social distance toward North Korean defectors? : the necessity of multicultural education approach. Paper presented at the annual meeting of the *Korean Association for Multicultural Education International Conference* (Via Zoom due to COVID-19).
+
+* **Jung, J.**, & Hwang, S. (2020). The influence of family income on adolescents’ Grit. Paper presented at 9th conference of the *Korean Children and Youth Panel Survey*, Seoul, Korea.
+
+* **Jung, J.** (2020). Discussion on “A perceptional analysis of pre-service elementary school teachers on digital citizenship education and its implications for moral education.” Paper presented at the annual Meeting of the *Korean Society for Moral & Ethics Education*, Seoul, Korea.
+
+* Kim, H., Yu, K., **Jung, J.** (2020). A longitudinal analysis of the characteristics of democratic citizens in South Korean moral education textbooks, 1973-2020. Paper presented at the annual Meeting of the *Korean Society for Moral & Ethics Education*, Seoul, Korea.
+
+* **Jung, J.** (2020). Gender representation in middle school moral education textbooks in South Korea, 1973-2019. Paper presented at the annual meeting of the *Comparative and International Education Society* (Via Zoom due to COVID-19).
+
+* **Jung, J.** (2019). Discussion on “Evidence-based practice in moral education.” Paper presented at the annual Meeting of the *Korean Society for Moral & Ethics Education*, CheongJu, Korea.
+
+* Kim, H., Yu, K., **Jung, J.**, Sin, J., & Kim, D. (2019). National citizenship and global citizenship in moral education textbook: From a neo-institutional perspective. Paper presented at the annual Meeting of the *Korean Society for Moral & Ethics Education*, CheongJu, Korea.
+
+* **Chong, J.** (2019). Successful women as role models for adolescents’ citizenship self-efficacy: A comparative study of 27 countries. Poster presented at the annual meeting of the *Comparative and International Education Society*, San Francisco.
+
+* Yu, K., Kim, H., & **Chong, J.** (2019). The effect of school type on student civic competency: Evidence from South Korea. Paper presented at the annual meeting of the *Comparative and International Education Society*, San Francisco.
+
+
+<!-- 
+## SELECTED CONFERENCE PRESENTATIONS 
+† Indicates first author presentation
+
+- **2026**: Association for Education Finance and Policy†
+
+- **2025**: Association for Public Policy Analysis and Management†; Society for Research on Educational Effectiveness†
+
+- **2024**: Association for Education Finance and Policy†; Association for Public Policy Analysis and Management†; American Educational Research Association†; Comparative and International Education Society; Population Association of America†
+
+- **2023**: Association for Education Finance and Policy†; Association for Public Policy Analysis and Management†; European Association for Research on Learning and Instruction; IEA International Research Conference; Midwest Political Science Association†; Society for Research on Educational Effectiveness†; Southern Economic Association†
+
+- **2022**: American Educational Research Association†; Korean Education Longitudinal Study Conference; Pennsylvania State University College of Education Research Conference†
+
+- **2021**: International Conference on Education Research†; Korean Education Longitudinal Study Conference; Pennsylvania State University College of Education Research Conference†; Seoul National University College of Education Research Conference; Society for the Psychological Study of Social Issues†
+
+- **2020**: Comparative and International Education Society†; Korean Association for Multicultural Education International Conference†; Korean Children and Youth Panel Survey†; Korean Society for Moral & Ethics Education
+
+- **2019**: Comparative and International Education Society†; Korean Society for Moral & Ethics Education
+ -->
+
+
+## INVITED TALKS
+
+- **Jung, J.**. (2026). The Effect of Working as a Tutor on Interest in Teaching: Evidence from a Regression Discontinuity Design. Paper presented at the winter collaborative meeting of the Council of Chief State School Officers.
+- **Jung, J.**, & Gopalan, M. (2024). The Stubborn Unresponsiveness of Youth Voter Turnout to Civic Education: Quasi-Experimental Evidence from State-Mandated Civics Tests. Paper presented at Education Policy Quantitative Method Seminar. University of Illinois Urbana-Champaign.
+- **Jung, J.** (2023). The role of early childhood education coverage policies. Paper presented at the Comparative and International Education Speaker Series. Pennsylvania State University
+
+
+
+## TEACHING EXPERIENCE
+
+- **Lecturer**, Introduction to Causal Inference (Undergraduate Research Bootcamp), Stanford University (2026 Summer)
+- **Teaching Assistant**, Education in American Society (Undergraduate course), Pennsylvania State University (2024 Spring and Summer)
+- **Middle School Teacher**, Ethics 1 & 2, Munwon Middle School (2021)
+- **Teaching Assistant**, Social Thought and Ethics (Undergraduate course) and North Korean Studies (Undergraduate course), Seoul National University (2017-2019)
+
+
+
+## SELECTED FELLOWSHIPS, SCHOLARSHIPS, AND AWARDS
+
+- **SREE Researchers of Color Mentored Travel Award**, Society for Research on Educational Effectiveness (2024)
+- **AEFP Roe L. Johns Student Travel Grant**, Association for Education Finance and Policy ($400) (2024)
+- **APPAM Equity and Inclusion Fellowship**, Association for Public Policy Analysis and Management (2023)
+- **SREE Researchers of Color Mentored Travel Award**, Society for Research on Educational Effectiveness (2023)
+- **Michael Salwen Scholarship**, Korean-American Educational Researchers Association ($500) (2023)
+- **AERA Graduate Student Travel Award**, AERA International Studies SIG ($350) (2023)
+- **AERA Graduate Student Travel Award**, AERA Division G ($95) (2023)
+- **AEFP Roe L. Johns Student Travel Grant**, Association for Education Finance and Policy ($145) (2023)
+- **California Health Interview Survey (CHIS) Data Student Scholarship**, UCLA Center for Health Policy Research ($500) (2023)
+- **NAEP Data Training Workshop Award**, American Institutes for Research (2023)
+- **Early Career Diversity Research Award**, Edna Bennett Pierce Prevention Research Center ($1,500) (2022-2023)
+  [Link to news article](https://prevention.psu.edu/news/prevention-research-center-funds-projects-promoting-the-health-of-diverse-groups/)
+- **P.E.O. International Peace Scholarship**, P.E.O. ($9,000) (2022-2023)
+- **CIED Summer Research Grant**, PSU Comparative and International Education Program ($1,000) (2022)
+- **AERA Graduate Student Travel Award**, AERA International Studies SIG ($160) (2022)
+- **Second Place**, Seoul National University College of Education Research Conference Award (2021)
+- **Fulbright Graduate Student Program Alternate Candidate**, Fulbright Korea (2020)
+- **Graduate Student Directed Research Grant**, Seoul National University (2019)
+- **Fellowship for Next Generation Scholars**, Seoul National University (2017-2018)
+- **ChungGuan Scholarship**, Seoul National University College of Education Alumni Association (2015)
+- **SNU Merit-Based Scholarship**, Seoul National University (2014-2016)
+
+
+
+## COMMUNITY SERVICE AND LEADERSHIP
+
+- **Vice President**, Education Policy Studies Student Association, Pennsylvania State University (2023-2024)
+- **Graduate Student Representative**, AERA International Studies SIG, American Educational Research Association (2023-2024)
+- **Student President**, Department of Ethics Education, Seoul National University (2015)
+- **Journal Referee**, American Educational Research Journal (2025); Asia Pacific Education Review (2026); Education Finance and Policy (2026); Educational Researcher (2024, 2024); Sleep Psychology (2025); Teachers College Record (2026); American Educational Research Association Conference Proposal (2022); Association for Education Finance and Policy Conference Proposal (2025); Association for Public Policy Analysis and Management Conference Proposal (2026); Society for Research on Educational Effectiveness Conference Proposal (2025)
+
+
+
+## PROFESSIONAL MEMBERSHIPS AND AFFILIATIONS
+
+- Association for Education Finance & Policy (AEFP)
+- American Educational Research Association (AERA)
+- Association for Public Policy Analysis & Management (APPAM)
+- Society for Research on Educational Effectiveness (SREE)
+
+## Reference
+
+- Susanna Loeb
+    -   Professor of Education at Stanford University
+    -   sloeb@stanford.edu
+- Maithreyi Gopalan
+    -   Associate Professor of Education Studies at University of Oregon
+    -   mgopalan@uoregon.edu
+- Andrew Fenelon
+    -   Associate Professor in School of Public Health at the University of Minnesota-Twin Cities.
+    -   afenelon@umn.edu
+- Soo-yong Byun
+    -   Professor of Education, Demography, and Asian Studies at the Penn State University
+    -   szb14@psu.edu
+- David Baker
+    -   Professor of Sociology, Education, and Demography at the Penn State University
+    -   dpb4@psu.edu
